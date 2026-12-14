@@ -6,7 +6,7 @@ Version:        0.1.0
 Release:        1%{?dist}
 Summary:        CPU/GPU shared-memory model in Rust, enforced by the type system
 
-License:        MIT
+License:        LicenseRef-TheLevel-RS-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/thelevel-rs
 Source0:        %{url}/archive/v%{version}/thelevel-rs-%{version}.tar.gz
 Source1:        thelevel-rs-%{version}-vendor.tar.xz
@@ -29,6 +29,11 @@ WgpuBackend (Vulkan/Metal/DX12 via wgpu, native only).
 This package builds from a vendored crate tree because wgpu and its
 dependencies are not yet packaged in Fedora.
 
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
+
 %prep
 %autosetup -n thelevel-rs-%{version}
 tar -xf %{SOURCE1}
@@ -47,7 +52,7 @@ tar -xf %{SOURCE1}
 %files
 %license LICENSE
 %license cargo-vendor.txt
-%doc README.md
+%doc README.md LICENSING.md
 %{_datadir}/cargo/registry/thelevel-%{version}
 
 %changelog

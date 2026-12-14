@@ -3,7 +3,7 @@ name = "thelevel"
 version = "0.1.0"
 edition = "2021"
 description = "A Rust contract for CPU/GPU shared memory: one handoff, one completion handle, one chain."
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/SimoesCTT/thelevel-rs"
 
 [dependencies]

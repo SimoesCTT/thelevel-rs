@@ -92,8 +92,5 @@ sudo dnf install --skip-broken rust-thelevel-devel
 
 ## License
 
-MIT. See LICENSE.
-EOF
-```
-
+TheLevel-RS is distributed under the TheLevel-RS Source-Available Licence 1.0 (`LicenseRef-TheLevel-RS-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
 
