@@ -2,6 +2,12 @@
 cat > ~/Desktop/thelevel-rs/README.md <<'EOF'
 # thelevel — the model, in Rust, on any native GPU
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux TheLevel-RS ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/hPISQ?utm_source=github&utm_medium=readme&utm_campaign=thelevel-rs) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 The C libraries (`the-level`, `copperlist`, `reach`) **describe** a
 contract for CPU/GPU shared memory. This crate **enforces** it: the
 handoff is a type transition the compiler checks, and the chain's
